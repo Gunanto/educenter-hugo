@@ -1,0 +1,75 @@
+################### Navigasi Bahasa Indonesia ####################
+
+# menu utama
+[[main]]
+name = "Tentang"
+url = "about/"
+weight = 1
+
+[[main]]
+name = "Program"
+url = "course/"
+weight = 2
+
+[[main]]
+weight = 3
+name = "Halaman"
+hasChildren = true
+
+  [[main]]
+  parent = "Halaman"
+  name = "Guru"
+  url = "teacher/"
+
+  [[main]]
+  parent = "Halaman"
+  name = "Pengumuman"
+  url = "notice/"
+
+  [[main]]
+  parent = "Halaman"
+  name = "Acara"
+  url = "event/"
+
+  [[main]]
+  parent = "Halaman"
+  name = "Beasiswa"
+  url = "scholarship/"
+
+  [[main]]
+  parent = "Halaman"
+  name = "Penelitian"
+  url = "research/"
+
+[[main]]
+name = "Berita"
+url = "blog/"
+weight = 4
+
+[[main]]
+name = "Kontak"
+url = "contact/"
+weight = 5
+
+
+# menu footer
+
+[[footer]]
+name = "Guru"
+url = "teacher/"
+
+[[footer]]
+name = "Pengumuman"
+url = "notice/"
+
+[[footer]]
+name = "Acara"
+url = "event/"
+
+[[footer]]
+name = "Beasiswa"
+url = "scholarship/"
+
+[[footer]]
+name = "Penelitian"
+url = "research/"

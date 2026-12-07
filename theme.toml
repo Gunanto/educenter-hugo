@@ -1,10 +1,10 @@
 name = "Educenter Hugo"
 license = "MIT"
 licenselink = "https://github.com/themefisher/educenter-hugo/blob/master/LICENSE"
-description = "Educenter is an educational website template powered by Hugo. It can be used as an online teaching platform, school and university website."
+description = "Educenter adalah template situs web pendidikan yang dibuat dengan Hugo. Template ini dapat digunakan sebagai platform pengajaran daring, situs web sekolah, dan situs web universitas."
 homepage = "https://gethugothemes.com/products/educenter-hugo/"
 demosite = "https://demo.gethugothemes.com/educenter/"
-tags = ["blog",'google-analytics', 'fast', 'modern', 'minimal', 'minimalistic', 'business', 'education', 'white', 'light', 'multilingual', "bootstrap", "company", "portfolio", "projects", "responsive", "themefisher", "gethugothemes"]
+tags = ["blog",'google-analytics', 'fast', 'modern', 'minimal', 'minimalistic', 'business', 'education', 'white', 'light', "bootstrap", "company", "portfolio", "projects", "responsive", "themefisher", "gethugothemes"]
 features = ["blog", "company", "responsive", "seo-friendly"]
 min_version = "0.115.1"
 

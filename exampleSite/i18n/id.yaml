@@ -1,0 +1,110 @@
+- id: read_more
+  translation: Baca Selengkapnya
+
+- id: contact_form
+  translation: Formulir Kontak
+
+- id: send
+  translation: Kirim Pesan
+
+- id: contact_info
+  translation: Info Kontak
+
+- id: subscribe_newsletter
+  translation: Berlangganan Buletin
+
+- id: subscribe
+  translation: Berlangganan
+
+- id: contact_us
+  translation: Hubungi Kami
+
+- id: latest_article
+  translation: Artikel Terbaru
+
+- id: categories
+  translation: Kategori
+
+- id: tags
+  translation: Tag
+
+- id: see_all
+  translation: Lihat Semua
+
+- id: apply_now
+  translation: Daftar Sekarang
+
+- id: posted_by
+  translation: Ditulis oleh
+
+- id: date
+  translation: Tanggal
+
+- id: time
+  translation: Waktu
+
+- id: category
+  translation: Kategori
+
+- id: related_course
+  translation: Program Terkait
+
+- id: duration
+  translation: Durasi
+
+- id: weekly
+  translation: per minggu
+
+- id: fee
+  translation: Biaya
+
+- id: teacher
+  translation: Guru
+
+- id: location
+  translation: Lokasi
+
+- id: entry_fee
+  translation: Biaya Masuk
+
+- id: event_speaker
+  translation: Pembicara Acara
+
+- id: more_event
+  translation: Acara Lainnya
+
+- id: join
+  translation: Gabung
+
+- id: enter_email
+  translation: Masukkan email Anda…
+
+- id: company
+  translation: Sekolah
+
+- id: links
+  translation: Tautan
+
+- id: courses
+  translation: Program
+
+- id: new_notice
+  translation: Pengumuman Terbaru
+
+- id: call
+  translation: Telepon
+
+- id: email
+  translation: Email
+
+- id: all
+  translation: Semua
+
+- id: interest
+  translation: RINGKASAN AKTIVITAS/MINAT
+
+- id: our_teachers
+  translation: Guru Kami
+
+- id: download
+  translation: Unduh

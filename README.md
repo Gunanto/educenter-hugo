@@ -1,5 +1,5 @@
 <h1 align=center>Educenter Hugo</h1> 
-<p align=center> Educenter is a Hugo theme designed specifically for educational websites. This sleek theme is packed with all the elements that you need to show info about your school, courses, instructors, announcements, and more. </p>
+<p align=center> Educenter adalah tema Hugo yang dirancang khusus untuk situs web pendidikan. Tema yang ramping ini dilengkapi semua elemen yang Anda butuhkan untuk menampilkan info tentang sekolah, program, guru, pengumuman, dan banyak lagi. </p>
 
 <h2 align="center"> <a target="_blank" href="https://demo.gethugothemes.com/educenter" rel="nofollow">👀Demo</a> | <a  target="_blank" href="https://pagespeed.web.dev/report?url=https%3A%2F%2Fdemo.gethugothemes.com%2Feducenter%2Fsite%2F&form_factor=desktop">Page Speed (96%)🚀</a></h2>
 
@@ -29,110 +29,108 @@
 </p>
 
 ---
-## 📌Key Features
+## 📌Fitur Utama
 
--  📄 19+ Pre-designed pages
--  📚Multiple language support (Fr, En) 
-- 〽️Google analytics  support 
--  📂CSS and Js bundle with hugo pipe
--  🔧Netlify settings predefine
--  👥Multiple author available
--  📝Contact form Support
--  📧Mailchimp integrate
--  👉GDPR consent enable
--  🌏Google map support
--  📰Top header customization
--  🗃️Taxonomy or category
--  ⚡Google page speed optimized
--  🧑‍💻Open graph meta tag
--  👉Twitter card meta tag
--  🌐Social Share
+-  📄 19+ Halaman yang sudah dirancang
+-  📚Dukungan Bahasa Indonesia (satu bahasa)
+- 〽️Dukungan Google Analytics
+-  📂CSS dan JS dibundel dengan Hugo Pipe
+-  🔧Pengaturan Netlify sudah disiapkan
+-  👥Dukungan banyak penulis
+-  📝Dukungan formulir kontak
+-  📧Terintegrasi Mailchimp
+-  👉Persetujuan GDPR tersedia
+-  🌏Dukungan Google Map
+-  📰Kustomisasi header atas
+-  🗃️Taksonomi atau kategori
+-  ⚡Dioptimalkan untuk kecepatan halaman Google
+-  🧑‍💻Meta tag Open Graph
+-  👉Meta tag kartu Twitter
+-  🌐Berbagi ke media sosial
 
-## 📄 19+ Pre-Designed Pages
+## 📄 19+ Halaman yang Sudah Dirancang
 
-- 🏠Home
-- 👤About
-- 👤Author Single Page
-- 📗Course Page
-- 📗Course Single Page
-- 🗂️Categories
-- 🗂️Category Single
-- 📝Blog
-- 📝Blog Single
-- 📞Contact
-- 📆Event Page 
-- 📆Event single Page
-- 📄Notice Page
-- 📄Notice Single Page
-- 📑Research Page 
-- 📑Research Single Page
-- 👑Scholarship Page
-- 🧑‍💼Teacher Page
-- 🧑‍💼Teacher Single Page 
-- 📖404 Page
+- 🏠Beranda
+- 👤Tentang
+- 👤Halaman Tunggal Penulis
+- 📗Halaman Program
+- 📗Halaman Tunggal Program
+- 🗂️Kategori
+- 🗂️Kategori Tunggal
+- 📝Berita
+- 📝Berita Tunggal
+- 📞Kontak
+- 📆Halaman Acara
+- 📆Halaman Tunggal Acara
+- 📄Halaman Pengumuman
+- 📄Halaman Tunggal Pengumuman
+- 📑Halaman Penelitian
+- 📑Halaman Tunggal Penelitian
+- 👑Halaman Beasiswa
+- 🧑‍💼Halaman Guru
+- 🧑‍💼Halaman Tunggal Guru
+- 📖Halaman 404
 
 
-## 🛠️Local development
+## 🛠️Pengembangan Lokal
 
 ```bash
-# clone the repository
+# klon repositori ini
 git clone git@github.com:themefisher/educenter-hugo.git
 
-# setup project
+# siapkan proyek
 $ npm run project-setup
 
-# Start local dev server
+# Jalankan server pengembangan lokal
 $ npm run dev
 ```
-Or Check out [Full Documentation](https://docs.gethugothemes.com/educenter/?ref=github).
+Atau lihat [Dokumentasi Lengkap](https://docs.gethugothemes.com/educenter/?ref=github).
 
 
-## 🔧Deployment and hosting
+## 🔧Deployment dan Hosting
 
 <!-- edit with sitepins -->
 
-## 📝 Edit Content with CMS
+## 📝 Mengedit Konten dengan CMS
 
-This template comes pre-configured with [**Sitepins**](https://sitepins.com/?aff=tfgithub), a Git-based Headless CMS designed for seamless content management. You can update your website’s text, images, and configuration without touching a single line of code.
+Template ini sudah dikonfigurasi dengan [**Sitepins**](https://sitepins.com/?aff=tfgithub), CMS Headless berbasis Git yang dirancang untuk pengelolaan konten yang mudah. Anda dapat memperbarui teks, gambar, dan konfigurasi situs web tanpa menyentuh satu baris kode pun.
 
-**How to get started:**
+**Cara memulai:**
 
-Click the Edit with Sitepins button below and follow the on-screen instructions to start editing your content visually.
+Klik tombol Edit with Sitepins di bawah ini dan ikuti petunjuk di layar untuk mulai mengedit konten secara visual.
 
   <a target="_blank" href="https://app.sitepins.com/new/clone?name=Educenter%20Hugo&repository=https://github.com/themefisher/educenter-hugo/?aff=tfgithub">
     <img src="https://sitepins.com/button.svg" alt="Edit with Sitepins">
   </a>
 
 <!-- reporting issue -->
-## 🐞Reporting Issues
-We use GitHub Issues as the official bug tracker for the Educenter  Template. Please Search [existing
-issues](https://github.com/themefisher/educenter-hugo/issues). Someone may have already reported the same problem.
-If your problem or idea has not been addressed yet, feel free to [open a new
-issue](https://github.com/themefisher/educenter-hugo/issues).
+## 🐞Melaporkan Masalah
+Kami menggunakan GitHub Issues sebagai pelacak bug resmi untuk Template Educenter. Silakan cari [issue yang sudah ada](https://github.com/themefisher/educenter-hugo/issues). Bisa jadi seseorang sudah pernah melaporkan masalah yang sama.
+Jika masalah atau ide Anda belum pernah dibahas, silakan [buat issue baru](https://github.com/themefisher/educenter-hugo/issues).
 
 
- ## 📱Submit Your Website To Our Showcase
+ ## 📱Kirim Situs Web Anda ke Showcase Kami
 
-Are you using Educenter Hugo theme? Submit it to our [showcase](https://gethugothemes.com/showcase). 
+Apakah Anda menggunakan tema Educenter Hugo? Kirimkan ke [showcase](https://gethugothemes.com/showcase) kami.
 
-Our showcase aims to demonstrate to the world what amazing websites people like you have created utilizing our Hugo themes and to show that Hugo has tremendous capabilities as a Static Site Generator. 
+Showcase kami bertujuan menunjukkan kepada dunia situs web luar biasa yang dibuat orang seperti Anda dengan tema Hugo kami, serta menunjukkan kemampuan Hugo yang luar biasa sebagai Static Site Generator.
 
-View all the websites powered by Educenter Hugo from [here](https://gethugothemes.com/showcase?theme=educenter). 
+Lihat semua situs web yang dibuat dengan Educenter Hugo di [sini](https://gethugothemes.com/showcase?theme=educenter).
 
-[Submit](https://gethugothemes.com/showcase?submit=show) your Educenter Hugo powered website.
+[Kirim](https://gethugothemes.com/showcase?submit=show) situs web Educenter Hugo Anda.
 
 <!-- licence -->
-## 📝License
-Copyright &copy; Designed by [Themefisher](https://themefisher.com) & Developed by
+## 📝Lisensi
+Hak cipta &copy; Dirancang oleh [Themefisher](https://themefisher.com) & Dikembangkan oleh
 [Gethugothemes](https://gethugothemes.com)
 
-**Code License:** Released under the [MIT](https://github.com/themefisher/educenter-hugo/blob/master/LICENSE) license.
+**Lisensi Kode:** Dirilis di bawah lisensi [MIT](https://github.com/themefisher/educenter-hugo/blob/master/LICENSE).
 
-**Image license:** The images are only for demonstration purposes. They have their licenses. We don't have permission to
-share those images.
+**Lisensi Gambar:** Gambar-gambar ini hanya untuk keperluan demonstrasi. Gambar tersebut memiliki lisensinya masing-masing. Kami tidak memiliki izin untuk
+membagikan gambar-gambar tersebut.
 
 <!-- resources -->
-## 👍Special Thanks
+## 👍Terima Kasih Khusus
 - [Bootstrap](https://getbootstrap.com)
 - [Jquery](https://jquery.com)
 - [Themify Icons](https://themify.me/themify-icons)
@@ -143,14 +141,14 @@ share those images.
 - [All Contributors](https://github.com/themefisher/educenter-hugo/graphs/contributors)
 
 
-## 👨‍💻Hire Us
-Besides developing unique, blazing-fast Hugo themes, we also provide customized services. We specialize in creating affordable, high-quality static websites based on Hugo. 
+## 👨‍💻Pekerjakan Kami
+Selain mengembangkan tema Hugo yang unik dan sangat cepat, kami juga menyediakan layanan kustomisasi. Kami berspesialisasi dalam membuat situs web statis berkualitas tinggi berbasis Hugo dengan harga terjangkau.
 
-If you need to customize the theme or complete website development from scratch, you can hire us. **Check Our 
-[Services](https://gethugothemes.com/services/?utm_source=educenter_github&utm_medium=referral&utm_campaign=github_theme_readme)**
+Jika Anda perlu mengkustomisasi tema atau mengembangkan situs web dari awal, Anda dapat mempekerjakan kami. **Lihat
+[Layanan](https://gethugothemes.com/services/?utm_source=educenter_github&utm_medium=referral&utm_campaign=github_theme_readme) kami**
 
 <!-- premium themes -->
-## 🔥Premium Themes By Us
+## 🔥Tema Premium dari Kami
 | [![Mega-Bundle-HUGO](https://demo.gethugothemes.com/thumbnails/bundle.png?)](https://gethugothemes.com/bundle/?utm_source=educenter_github&utm_medium=referral&utm_campaign=github_theme_readme) | [![Bizcraft](https://demo.gethugothemes.com/thumbnails/bizcraft.png)](https://gethugothemes.com/products/bizcraft/) | [![Meghna](https://demo.gethugothemes.com/thumbnails/bexer.png)](https://gethugothemes.com/products/bexer/) |
 |:---:|:---:|:---:|
-| **Get 55+ Premium Hugo Themes Bundle** | **Bizcraft** | **Bexer** |
+| **Dapatkan Bundel 55+ Tema Premium Hugo** | **Bizcraft** | **Bexer** |
